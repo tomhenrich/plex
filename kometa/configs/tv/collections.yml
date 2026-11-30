@@ -45,6 +45,16 @@ collections:
     minimum_items: 1
     collection_order: release
 
+  Dexter:
+    template:
+      name: tmdb
+      show:
+        - 1405
+        - 131927
+        - 259909
+        - 219937
+    summary: "Step into the twisted mind of Dexter Morgan, a forensic blood spatter analyst by day and a vigilante serial killer by night. Dexter’s story is one of deception, darkness, and the eternal struggle between good and evil."
+
   Doctor Who:
     template:
       name: tmdb
