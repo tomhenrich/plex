@@ -481,7 +481,6 @@ collections:
         unplayed: true
       sort_by: random
     sort_title: "!Unwatched"
-    collection_filtering: user
 
   Non-English:
     smart_filter:
