@@ -1,0 +1,66 @@
+- 408 # Snow White and the Seven Dwarfs
+- 10895 # Pinocchio
+- 756 # Fantasia
+- 11360 # Dumbo
+- 3170 # Bambi
+- 14906 # Saludos Amigos
+- 15947 # The Three Caballeros
+- 20343 # Make Mine Music
+- 46929 # Fun and Fancy Free
+- 13757 # Melody Time
+- 13465 # The Adventures of Ichabod and Mr. Toad
+- 11224 # Cinderella
+- 12092 # Alice in Wonderland
+- 10693 # Peter Pan
+- 10340 # Lady and the Tramp
+- 10882 # Sleeping Beauty
+- 12230 # One Hundred and One Dalmatians
+- 9078 # The Sword in the Stone
+- 9325 # The Jungle Book
+- 10112 # The Aristocats
+- 11886 # Robin Hood
+- 250480 # The Many Adventures of Winnie the Pooh
+- 11319 # The Rescuers
+- 10948 # The Fox and the Hound
+- 10957 # The Black Cauldron
+- 9994 # The Great Mouse Detective
+- 12233 # Oliver & Company
+- 10144 # The Little Mermaid
+- 10837 # DuckTales: The Movie - Treasure of the Lost Lamp
+- 11135 # The Rescuers Down Under
+- 10020 # Beauty and the Beast
+- 812 # Aladdin
+- 8587 # The Lion King
+- 15789 # A Goofy Movie
+- 10530 # Pocahontas
+- 10545 # The Hunchback of Notre Dame
+- 11970 # Hercules
+- 10674 # Mulan
+- 37135 # Tarzan
+- 49948 # Fantasia 2000
+- 10567 # Dinosaur
+- 11688 # The Emperor's New Groove
+- 10865 # Atlantis: The Lost Empire
+- 11544 # Lilo & Stitch
+- 9016 # Treasure Planet
+- 10009 # Brother Bear
+- 13700 # Home on the Range
+- 9982 # Chicken Little
+- 1267 # Meet the Robinsons
+- 13053 # Bolt
+- 10198 # The Princess and the Frog
+- 38757 # Tangled
+- 51162 # Winnie the Pooh
+- 82690 # Wreck-It Ralph
+- 109445 # Frozen
+- 177572 # Big Hero 6
+- 269149 # Zootopia
+- 277834 # Moana
+- 404368 # Ralph Breaks the Internet
+- 330457 # Frozen II
+- 527774 # Raya and the Last Dragon
+- 568124 # Encanto
+- 877269 # Strange World
+- 1022796 # Wish
+- 1241982 # Moana 2
+- 1084242 # Zootopia 2
