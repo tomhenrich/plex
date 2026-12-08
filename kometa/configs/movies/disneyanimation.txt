@@ -40,12 +40,19 @@
 - 49948 # Fantasia 2000
 - 10567 # Dinosaur
 - 11688 # The Emperor's New Groove
+- 18269 # Lady and the Tramp 2
 - 10865 # Atlantis: The Lost Empire
+- 14128 # Cinderella II
 - 11544 # Lilo & Stitch
 - 9016 # Treasure Planet
+- 13654 # 101 Dalmatians II
 - 10009 # Brother Bear
 - 13700 # Home on the Range
 - 9982 # Chicken Little
+- 13205 # Bambi II
+- 16119 # Cinderella III
+- 100970 # Fox and the Hound 2
+- 10010 # Brother Bear 2
 - 1267 # Meet the Robinsons
 - 13053 # Bolt
 - 10198 # The Princess and the Frog
